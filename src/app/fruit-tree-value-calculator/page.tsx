@@ -4,7 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Fruit Tree Value Calculator | Free Estimate | ArborValue",
+  title: "Fruit Tree Value Calculator | Free Estimate",
   description: "Calculate the value of your fruit tree for free. Get replacement cost, annual fruit production revenue, and landscape benefits for apple, cherry, pear, citrus, and more.",
   keywords: "fruit tree value calculator, how much is a fruit tree worth, fruit tree appraisal, apple tree value, cherry tree value, citrus tree value",
   openGraph: {

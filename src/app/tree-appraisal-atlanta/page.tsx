@@ -4,11 +4,11 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Tree Appraisal Atlanta, GA | Free CTLA Calculator | ArborValue",
+  title: "Tree Appraisal Atlanta, GA | Free CTLA Calculator",
   description: "Get a professional tree appraisal in Atlanta, GA. Atlanta's 47% tree canopy and city ordinance require permits for trees over 6\" DBH - know your tree's value before any decision.",
   keywords: "tree appraisal Atlanta, Atlanta tree appraisal, tree value Atlanta GA, CTLA tree appraisal Atlanta, Atlanta tree ordinance, tree permit Atlanta",
   openGraph: {
-    title: "Tree Appraisal Atlanta, GA | Free CTLA Calculator | ArborValue",
+    title: "Tree Appraisal Atlanta, GA | Free CTLA Calculator | Arbor Value",
     description: "Atlanta is The City in a Forest. Find out what your trees are worth with a free professional appraisal estimate.",
     type: "article",
   },

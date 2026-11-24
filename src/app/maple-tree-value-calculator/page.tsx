@@ -4,7 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Maple Tree Value Calculator | Free Estimate | ArborValue",
+  title: "Maple Tree Value Calculator | Free Estimate",
   description: "Calculate the value of your maple tree for free. Get replacement cost, lumber value, syrup production potential, and ecosystem benefits using professional CTLA methods.",
   keywords: "maple tree value calculator, maple tree worth, how much is a maple tree worth, maple tree appraisal, sugar maple value, red maple value",
   openGraph: {

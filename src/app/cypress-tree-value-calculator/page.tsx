@@ -4,7 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Cypress Tree Value Calculator | Free Estimate | ArborValue",
+  title: "Cypress Tree Value Calculator | Free Estimate",
   description: "Calculate the value of your cypress tree for free. Get replacement cost, lumber value, and ecosystem benefits for bald cypress, Italian cypress, and Leyland cypress using CTLA methods.",
   keywords: "cypress tree value calculator, cypress tree worth, bald cypress value, cypress wood value, cypress lumber value, cypress tree appraisal",
   openGraph: {

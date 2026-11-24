@@ -4,8 +4,8 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Black Walnut Tree Value Calculator | Free Estimate | ArborValue",
-  description: "Calculate the value of your black walnut tree for free. Get replacement cost, lumber value, and ecosystem benefits using professional CTLA appraisal methods.",
+  title: { absolute: "Black Walnut Tree Value: $10K–$50K+ | Free Calculator" },
+  description: "How much is a black walnut tree worth? Mature landscape black walnuts are often valued at $10,000–$50,000+, and timber alone can bring $2,000–$10,000. Get a free estimate for your tree in 2 minutes.",
   keywords: "black walnut tree value calculator, black walnut tree worth, how much is a black walnut tree worth, black walnut tree appraisal",
   openGraph: {
     title: "Black Walnut Tree Value Calculator | Free Estimate",

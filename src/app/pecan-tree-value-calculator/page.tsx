@@ -4,7 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Pecan Tree Value Calculator | Free Estimate | ArborValue",
+  title: "Pecan Tree Value Calculator | Free Estimate",
   description: "Calculate the value of your pecan tree for free. Get replacement cost, nut production revenue, lumber value, and ecosystem benefits using professional CTLA methods.",
   keywords: "pecan tree value calculator, how much is a pecan tree worth, pecan tree appraisal, pecan tree value, pecan nut production value",
   openGraph: {

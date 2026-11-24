@@ -4,11 +4,11 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Tree Value Calculator Atlanta | Free Estimate | ArborValue",
+  title: "Tree Value Calculator Atlanta | Free Estimate",
   description: "Calculate the value of your Atlanta tree for free. Get a professional CTLA-based estimate for any species - willow oak, magnolia, pine, dogwood - in seconds.",
   keywords: "tree value calculator Atlanta, Atlanta tree value, how much is my tree worth Atlanta, tree appraisal calculator Atlanta, Atlanta tree worth",
   openGraph: {
-    title: "Tree Value Calculator Atlanta | Free Estimate | ArborValue",
+    title: "Tree Value Calculator Atlanta | Free Estimate | Arbor Value",
     description: "How much is your Atlanta tree worth? Free professional estimate in 2 minutes.",
     type: "article",
   },

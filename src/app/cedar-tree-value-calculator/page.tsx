@@ -4,7 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Cedar Tree Value Calculator | Free Estimate | ArborValue",
+  title: "Cedar Tree Value Calculator | Free Estimate",
   description: "Calculate the value of your cedar tree for free. Get replacement cost, rot-resistant lumber value, and durable landscape benefits using professional CTLA appraisal methods.",
   keywords: "cedar tree value calculator, cedar tree worth, how much is a cedar tree worth, cedar tree appraisal, eastern red cedar value",
   openGraph: {

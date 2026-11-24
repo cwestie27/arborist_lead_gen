@@ -4,7 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Oak Tree Value Calculator | Free Estimate | ArborValue",
+  title: "Oak Tree Value Calculator | Free Estimate",
   description: "Calculate the value of your oak tree for free. Get replacement cost, premium hardwood lumber value, and ecosystem benefits using professional CTLA appraisal methods.",
   keywords: "oak tree value calculator, oak tree worth, how much is an oak tree worth, oak tree appraisal, white oak tree value, red oak tree value",
   openGraph: {
