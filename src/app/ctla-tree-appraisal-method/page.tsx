@@ -4,6 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/ctla-tree-appraisal-method" },
   title: "CTLA Tree Appraisal Method Explained | Trunk Formula Method Guide 2025",
   description: "Complete guide to the CTLA Trunk Formula Method for tree appraisal. Learn how certified arborists calculate tree replacement value, the 4 key factors, and when you need one.",
   keywords: "CTLA tree appraisal, trunk formula method, tree appraisal method, how to appraise a tree, CTLA formula, tree replacement value calculation",

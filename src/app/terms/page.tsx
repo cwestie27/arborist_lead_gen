@@ -3,6 +3,7 @@ import Link from "next/link";
 import { TreeDeciduous, ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/terms" },
   title: "Terms of Service",
   description: "Arbor Value terms of service - rules and guidelines for using our tree valuation service.",
 };

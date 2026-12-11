@@ -3,6 +3,7 @@ import Link from "next/link";
 import { TreeDeciduous, ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy" },
   title: "Privacy Policy",
   description: "Arbor Value privacy policy - how we collect, use, and protect your data.",
 };

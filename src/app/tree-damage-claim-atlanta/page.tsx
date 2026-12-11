@@ -4,6 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/tree-damage-claim-atlanta" },
   title: "Tree Damage Insurance Claim Atlanta | Get Your Tree Appraised First",
   description: "Tree fell on your house in Atlanta? Get a professional tree appraisal BEFORE filing your insurance claim. Atlanta storms cause thousands of tree damage claims annually - know your rights.",
   keywords: "tree damage claim Atlanta, tree fell on house Atlanta, Atlanta tree insurance claim, tree storm damage Atlanta, Atlanta tree appraisal insurance, ice storm tree damage Atlanta",

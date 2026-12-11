@@ -4,8 +4,9 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Oak Tree Value Calculator | Free Estimate",
-  description: "Calculate the value of your oak tree for free. Get replacement cost, premium hardwood lumber value, and ecosystem benefits using professional CTLA appraisal methods.",
+  alternates: { canonical: "/oak-tree-value-calculator" },
+  title: { absolute: "Oak Tree Value: $15K–$60K+ | Free Calculator" },
+  description: "How much is an oak tree worth? Mature landscape oaks are typically valued at $15,000–$60,000+, with white oaks at the top of that range. Get a free estimate for your oak in 2 minutes.",
   keywords: "oak tree value calculator, oak tree worth, how much is an oak tree worth, oak tree appraisal, white oak tree value, red oak tree value",
   openGraph: {
     title: "Oak Tree Value Calculator | Free Estimate",
@@ -36,7 +37,7 @@ export default function OakCalculatorPage() {
             </h1>
 
             <p className="text-lg md:text-xl text-charcoal-600 mb-10 max-w-3xl mx-auto leading-relaxed">
-              Oak trees are North America's most valuable landscape investment. Calculate your tree's worth based on species, size, location, and premium timber value using professional appraisal methods.
+              A mature landscape oak is typically worth $15,000–$60,000+, and white oaks sit at the top of that range. Calculate your tree's worth based on species, size, location, and premium timber value using professional appraisal methods.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

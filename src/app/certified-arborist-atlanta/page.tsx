@@ -4,6 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/certified-arborist-atlanta" },
   title: "Certified Arborist Atlanta, GA | Find ISA Certified Tree Experts",
   description: "Find ISA certified arborists in Atlanta, GA. Learn what certification means, why it matters for tree appraisals ($200–$400 written reports), and get a free tree valuation.",
   keywords: "certified arborist Atlanta, ISA certified arborist Atlanta GA, tree appraisal written report Atlanta, tree expert Atlanta, arborist near me Atlanta",

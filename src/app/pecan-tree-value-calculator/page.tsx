@@ -4,8 +4,9 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Pecan Tree Value Calculator | Free Estimate",
-  description: "Calculate the value of your pecan tree for free. Get replacement cost, nut production revenue, lumber value, and ecosystem benefits using professional CTLA methods.",
+  alternates: { canonical: "/pecan-tree-value-calculator" },
+  title: { absolute: "Pecan Tree Value: $8K–$60K+ | Free Calculator" },
+  description: "How much is a pecan tree worth? Mature pecan trees are typically valued at $8,000–$60,000+ depending on size, variety and condition. Get a free estimate for your pecan in 2 minutes.",
   keywords: "pecan tree value calculator, how much is a pecan tree worth, pecan tree appraisal, pecan tree value, pecan nut production value",
   openGraph: {
     title: "Pecan Tree Value Calculator | Free Estimate",
@@ -36,7 +37,7 @@ export default function PecanCalculatorPage() {
             </h1>
 
             <p className="text-lg md:text-xl text-charcoal-600 mb-10 max-w-3xl mx-auto leading-relaxed">
-              Pecan trees are among the most valuable landscape trees in the Southern United States, combining premium hardwood, annual nut production revenue, and exceptional shade. Calculate your pecan tree&apos;s total worth using certified appraisal methods.
+              A mature pecan tree is typically worth $8,000–$60,000+. Pecans are among the most valuable landscape trees in the Southern United States, combining premium hardwood, annual nut production revenue, and exceptional shade. Calculate your pecan tree&apos;s total worth using certified appraisal methods.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -4,6 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/resources" },
   title: "Tree Value Resources - Guides, Calculators & Expert Information",
   description: "Complete resource hub for tree valuation, appraisals, and replacement costs. Free calculators, expert guides, and professional insights for tree owners.",
   keywords: "tree value resources, tree appraisal guides, tree calculators, tree replacement cost, arborist resources",

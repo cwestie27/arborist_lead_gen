@@ -4,8 +4,9 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Cedar Tree Value Calculator | Free Estimate",
-  description: "Calculate the value of your cedar tree for free. Get replacement cost, rot-resistant lumber value, and durable landscape benefits using professional CTLA appraisal methods.",
+  alternates: { canonical: "/cedar-tree-value-calculator" },
+  title: { absolute: "Cedar Tree Value: $5K–$25K+ | Free Calculator" },
+  description: "How much is a cedar tree worth? Landscape cedars are typically valued at $5,000–$20,000, and large western red cedars can reach $25,000+. Get a free estimate for your cedar in 2 minutes.",
   keywords: "cedar tree value calculator, cedar tree worth, how much is a cedar tree worth, cedar tree appraisal, eastern red cedar value",
   openGraph: {
     title: "Cedar Tree Value Calculator | Free Estimate",
@@ -36,7 +37,7 @@ export default function CedarCalculatorPage() {
             </h1>
 
             <p className="text-lg md:text-xl text-charcoal-600 mb-10 max-w-3xl mx-auto leading-relaxed">
-              Cedar trees provide exceptional value through their naturally rot-resistant wood, evergreen beauty, and unique aromatic properties. Calculate your tree's worth across multiple value streams with professional appraisal methods.
+              A landscape cedar is typically worth $5,000–$20,000, and large western red cedars can reach $25,000+. Cedar trees provide exceptional value through their naturally rot-resistant wood, evergreen beauty, and unique aromatic properties. Calculate your tree's worth across multiple value streams with professional appraisal methods.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -4,6 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/black-walnut-tree-value-calculator" },
   title: { absolute: "Black Walnut Tree Value: $10K–$50K+ | Free Calculator" },
   description: "How much is a black walnut tree worth? Mature landscape black walnuts are often valued at $10,000–$50,000+, and timber alone can bring $2,000–$10,000. Get a free estimate for your tree in 2 minutes.",
   keywords: "black walnut tree value calculator, black walnut tree worth, how much is a black walnut tree worth, black walnut tree appraisal",
@@ -36,7 +37,7 @@ export default function BlackWalnutCalculatorPage() {
             </h1>
 
             <p className="text-lg md:text-xl text-charcoal-600 mb-10 max-w-3xl mx-auto leading-relaxed">
-              Black walnut trees are among the most valuable in North America. Calculate your tree's worth for timber value, nut production, and landscape significance with our free tool.
+              A mature black walnut is typically worth $10,000–$50,000+ as a landscape tree, and its timber alone can bring $2,000–$10,000. Size, trunk quality and location set where yours falls. Calculate your tree's value in 2 minutes with our free tool.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

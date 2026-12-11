@@ -4,6 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/property-value-trees" },
   title: "Do Trees Increase Property Value? The Data Says Yes | 2025 Guide",
   description: "Trees can increase property value by 7-19%. Learn which trees add the most value, how much shade and curb appeal are worth, and research-backed ROI numbers.",
   keywords: "do trees increase property value, trees property value, tree value real estate, curb appeal trees, trees home value, landscaping ROI",

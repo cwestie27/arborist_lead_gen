@@ -4,6 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/tree-damage-insurance-claim" },
   title: "Tree Damage Insurance Claims: What to Do When a Tree Falls | 2025 Guide",
   description: "Step-by-step guide for tree damage insurance claims. Learn what's covered, how to document damage, tree appraisal requirements, and how to maximize your claim.",
   keywords: "tree damage insurance claim, tree fell on house insurance, tree removal insurance, tree appraisal insurance, storm damage tree claim",

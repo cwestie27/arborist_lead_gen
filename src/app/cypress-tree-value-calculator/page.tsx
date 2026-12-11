@@ -4,8 +4,9 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Cypress Tree Value Calculator | Free Estimate",
-  description: "Calculate the value of your cypress tree for free. Get replacement cost, lumber value, and ecosystem benefits for bald cypress, Italian cypress, and Leyland cypress using CTLA methods.",
+  alternates: { canonical: "/cypress-tree-value-calculator" },
+  title: { absolute: "Cypress Tree Value: $8K–$50K+ | Free Calculator" },
+  description: "How much is a cypress tree worth? Mature bald cypress specimens are typically valued at $8,000–$50,000+. Get a free estimate for your cypress in 2 minutes.",
   keywords: "cypress tree value calculator, cypress tree worth, bald cypress value, cypress wood value, cypress lumber value, cypress tree appraisal",
   openGraph: {
     title: "Cypress Tree Value Calculator | Free Estimate",
@@ -36,7 +37,7 @@ export default function CypressCalculatorPage() {
             </h1>
 
             <p className="text-lg md:text-xl text-charcoal-600 mb-10 max-w-3xl mx-auto leading-relaxed">
-              Cypress trees are prized for their extraordinary rot-resistant wood, wetland adaptability, and lifespans exceeding 1,000 years. Bald cypress specimens are among the most valuable landscape trees in the Southeast, with their distinctive buttressed trunks and feathery foliage.
+              A mature bald cypress is typically worth $8,000–$50,000+. Cypress trees are prized for their extraordinary rot-resistant wood, wetland adaptability, and lifespans exceeding 1,000 years. Bald cypress specimens are among the most valuable landscape trees in the Southeast, with their distinctive buttressed trunks and feathery foliage.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

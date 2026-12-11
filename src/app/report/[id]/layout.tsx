@@ -37,6 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const ogImageUrl = `/api/og?trees=${totals.treeCount}&value=${structuralValue}&eco=${ecoValue}`;
 
   return {
+    robots: { index: false, follow: true },
     title,
     description,
     openGraph: {

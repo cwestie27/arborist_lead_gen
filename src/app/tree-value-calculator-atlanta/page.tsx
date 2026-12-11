@@ -4,6 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/tree-value-calculator-atlanta" },
   title: "Tree Value Calculator Atlanta | Free Estimate",
   description: "Calculate the value of your Atlanta tree for free. Get a professional CTLA-based estimate for any species - willow oak, magnolia, pine, dogwood - in seconds.",
   keywords: "tree value calculator Atlanta, Atlanta tree value, how much is my tree worth Atlanta, tree appraisal calculator Atlanta, Atlanta tree worth",

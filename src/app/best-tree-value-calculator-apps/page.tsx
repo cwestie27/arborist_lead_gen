@@ -4,6 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/best-tree-value-calculator-apps" },
   title: "Best Tree Value Calculator Apps & Tools (2026)",
   description: "Compare the best tree value calculator apps and tools in 2026. Free and paid options including ArborValue, i-Tree, and professional CTLA appraisal methods.",
   keywords: "tree value calculator app, tree value calculator app free, best tree value calculator, tree burl value calculator app, tree appraisal tools",

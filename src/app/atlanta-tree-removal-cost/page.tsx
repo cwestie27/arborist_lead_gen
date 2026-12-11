@@ -4,6 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/atlanta-tree-removal-cost" },
   title: "Tree Removal Cost Atlanta, GA | 2025 Price Guide",
   description: "Atlanta tree removal costs range from $300 to $3,000+ depending on size and location. But before you remove it - find out what your tree is worth. Free estimate.",
   keywords: "tree removal cost Atlanta, Atlanta tree removal price, how much to remove a tree Atlanta, tree removal Atlanta GA, Atlanta tree cutting cost 2025",

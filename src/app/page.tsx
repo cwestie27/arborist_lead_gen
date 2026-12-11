@@ -1,6 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { TreeDeciduous, Calculator, Mail, Shield, ArrowRight, AlertTriangle, Scan } from "lucide-react";
 import { Button } from "@/components/ui";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (

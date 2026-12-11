@@ -4,6 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/most-valuable-trees" },
   title: "Most Valuable Trees for Your Property | Tree Species Value Rankings 2025",
   description: "Discover which trees are worth the most. Complete guide to high-value tree species including oaks, maples, black walnut, and more. See value ranges from $5,000 to $100,000+.",
   keywords: "most valuable trees, valuable tree species, high value trees, tree worth by species, expensive trees, black walnut tree value, oak tree value",

@@ -4,6 +4,7 @@ import { Button } from "@/components/ui";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/live-oak-tree-value-calculator" },
   title: "Live Oak Tree Value Calculator | Free Estimate",
   description: "Calculate the value of your live oak tree for free. Get replacement cost, heritage value, shade benefits, and ecosystem worth using professional CTLA methods.",
   keywords: "live oak tree value calculator, live oak tree worth, live oak appraisal value, how much is a live oak worth, live oak property value",

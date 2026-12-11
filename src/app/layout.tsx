@@ -84,9 +84,6 @@ export const metadata: Metadata = {
       "Calculate the true value of your trees. Get a professional tree valuation report.",
     images: ["/og-image.png"],
   },
-  alternates: {
-    canonical: siteUrl,
-  },
 };
 
 export default function RootLayout({

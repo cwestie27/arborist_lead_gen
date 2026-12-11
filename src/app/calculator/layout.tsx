@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/calculator" },
   title: "Free Tree Value Calculator",
   description:
     "Calculate your tree's replacement value in under 2 minutes. Get a professional valuation report showing structural worth and annual ecosystem benefits.",
