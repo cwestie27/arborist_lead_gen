@@ -336,13 +336,6 @@ export default function CedarCalculatorPage() {
               </div>
             </Link>
 
-            <Link href="/pine-tree-value-calculator" className="block">
-              <div className="bg-white rounded-xl p-6 border border-charcoal-100 hover:border-emerald-200 transition-colors">
-                <h3 className="font-semibold text-charcoal-900 mb-2">Pine Tree Calculator</h3>
-                <p className="text-sm text-charcoal-600">Compare with common conifers</p>
-              </div>
-            </Link>
-
             <Link href="/cypress-tree-value-calculator" className="block">
               <div className="bg-white rounded-xl p-6 border border-charcoal-100 hover:border-emerald-200 transition-colors">
                 <h3 className="font-semibold text-charcoal-900 mb-2">Cypress Tree Calculator</h3>
